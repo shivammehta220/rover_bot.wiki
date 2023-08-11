@@ -1,0 +1,1 @@
+![1](/assets/assembly/assembled1.png)
