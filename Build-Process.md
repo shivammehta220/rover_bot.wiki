@@ -1,1 +1,1 @@
-![1](/assets/assembly/assembled1.png)
+![Design](/assets/assembly/assembled1.png)
