@@ -1,5 +1,7 @@
-Welcome to the rover_bot wiki!
+# Welcome to the rover_bot wiki
+Here information and the build progess of the entire build can be found
 
+## Research and BOM
 
 * The DC motors chosen for this project, required it to be 25mm in diameter as that was the chassis design was for. The motor chosen also has a optical encoder sensor, which will be used for speed feedback. For the additional electronic, they were not specific for this chassis design and the following is a list of their description:
 * 2X Pololu Motoron M3S256 3 motor controller: These were chosen as each controller allowed three motors to be connected, with individual speed control. This reduced the amount of controller needed to two, and it was interfaced with the microcontroller using I2C.
