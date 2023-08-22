@@ -13,8 +13,9 @@
 ![PCBA](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/motor_driver9.png)
 ![PCBA](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/motor_driver10.png)
 
-# Voltage Regulator and LV switch
-
-# Raspberry Pi Pico and 4
+# Voltage Regulator, LV switch, Raspberry Pi Pico and 4
+![top deck](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/first_floor.png)
+![Pico](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/pico_board.png)
 
 # NeoPixel LEDs
+![LEDS](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/rear_lights.png)
