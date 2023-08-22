@@ -1,5 +1,6 @@
 # Welcome to the rover_bot wiki
 Here information and the build progess of the entire build can be found
+![Main](https://github.com/shivammehta220/rover_bot/blob/main/assets/fullstack2.png)
 
 ## Research and BOM
 
