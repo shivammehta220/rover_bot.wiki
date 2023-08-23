@@ -1,1 +1,1 @@
-ex
+This project includes a fork of a repository initially made for Arduino. The original code has been heavily modified to work with the Raspberry Pi Pico, while still using the same commands from ROS2 nodes for communication.
