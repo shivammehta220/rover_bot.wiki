@@ -1,4 +1,3 @@
-## Frame and URDF
 From the CAD model, STL meshes were created for each joint (not each CAD component). Using the CAD data, the center of mass and weight were estimated for the URDF file. Each wheel joint has been set, and RViz2 was used to visualize the frame.
 
 ## System Design
