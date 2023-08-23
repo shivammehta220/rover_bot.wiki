@@ -1,4 +1,4 @@
-# My menu
+# Menu
 * [Home][home]
 * [Assembly and Wiring][Assembly_Wiring]
 * [Enviroment and ROS2][Enviroment_ROS2]
