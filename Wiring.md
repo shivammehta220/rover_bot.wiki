@@ -1,9 +1,12 @@
-# Battery and Motors
+# Assembly
+The assembly process included steps such as mounting the power distribution board, soldering battery leads and wires for motor controllers, creating a custom motor controller and encoder prototype board, extending motor wires, installing motors, and testing encoder outputs.
+
+## Battery and Motors
 ![PDB](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/PDB.png)
 ![Fuse](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/fuse.png)
 ![Plug](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/battery_plug.png)
 
-# Motor Controller and Encoders 
+## Motor Controller and Encoders 
 ![wire](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/motor_wire.png)
 ![wire sleeved](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/motor_wire3.png)
 
@@ -13,9 +16,9 @@
 ![PCBA](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/motor_driver9.png)
 ![PCBA](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/motor_driver10.png)
 
-# Voltage Regulator, LV switch, Raspberry Pi Pico and 4
+## Voltage Regulator, LV switch, Raspberry Pi Pico and 4
 ![top deck](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/first_floor.png)
 ![Pico](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/pico_board.png)
 
-# NeoPixel LEDs
+## NeoPixel LEDs
 ![LEDS](https://github.com/shivammehta220/rover_bot/blob/main/assets/assembly/rear_lights.png)
