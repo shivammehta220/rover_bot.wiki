@@ -1,9 +1,9 @@
 The assembly and wiring process included steps such as mounting the power distribution board, soldering battery leads and wires for motor controllers, creating a custom motor controller and encoder prototype board, extending motor wires, installing motors, and assembling the frame. The rover's main components include a Raspberry Pi 4 running Ubuntu 22.04 server, DC motors with encoders, and a Pololu motor controller. The Raspberry Pi Pico is used to control the motors, receiving commands from ROS2 over USB.
 
-1. [Battery and Motors](#Battery_and_Motors)
-2. [Motor Controller and Encoders](#Motor_Controller_and_Encoders)
-3. [Voltage Regulator, LV switch, Raspberry Pi Pico and 4](#Voltage_Regulator,_LV_switch,_Raspberry_Pi_Pico_and_4)
-4. [NeoPixel LEDs](#NeoPixel_LEDs)
+1. [Battery and Motors](https://github.com/shivammehta220/rover_bot/wiki/Assembly-and-Wiring#battery-and-motors)
+2. [Motor Controller and Encoders](https://github.com/shivammehta220/rover_bot/wiki/Assembly-and-Wiring#motor-controller-and-encoders)
+3. [Voltage Regulator, LV switch, Raspberry Pi Pico and 4](https://github.com/shivammehta220/rover_bot/wiki/Assembly-and-Wiring#voltage-regulator-lv-switch-raspberry-pi-pico-and-4)
+4. [NeoPixel LEDs](https://github.com/shivammehta220/rover_bot/wiki/Assembly-and-Wiring#neopixel-leds)
 
 
 # Battery and Motors
