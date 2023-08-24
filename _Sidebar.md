@@ -1,6 +1,10 @@
 # Menu
 * [Home][home]
 * [Assembly and Wiring][Assembly_Wiring]
+  1. [Battery and Motors](https://github.com/shivammehta220/rover_bot/wiki/Assembly-and-Wiring#battery-and-motors)
+  2. [Motor Controller and Encoders](https://github.com/shivammehta220/rover_bot/wiki/Assembly-and-Wiring#motor-controller-and-encoders)
+  3. [Voltage Regulator, LV switch, Raspberry Pi Pico and 4](https://github.com/shivammehta220/rover_bot/wiki/Assembly-and-Wiring#voltage-regulator-lv-switch-raspberry-pi-pico-and-4)
+  4. [NeoPixel LEDs](https://github.com/shivammehta220/rover_bot/wiki/Assembly-and-Wiring#neopixel-leds)
 * [Enviroment and ROS2][Enviroment_ROS2]
 * [Gazebo][gazebo]
 * [ros2_control][ros2_control]
