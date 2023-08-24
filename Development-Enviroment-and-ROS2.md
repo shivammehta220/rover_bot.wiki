@@ -1,7 +1,11 @@
+1. [Network Structure](https://github.com/shivammehta220/rover_bot/wiki/Development-Enviroment-and-ROS2#network-structure)
+2. [Ubuntu and Tools](https://github.com/shivammehta220/rover_bot/wiki/Development-Enviroment-and-ROS2#ubuntu-and-tools)
+3. [ROS2](https://github.com/shivammehta220/rover_bot/wiki/Development-Enviroment-and-ROS2#ROS2)
+
 # Network Structure
 To ensure efficient communication and rapid data transfer between the Raspberry Pi and dev machienes, as well as to establish a dependable connection for sending ROS messages, a dedicated router-network setup has been implemented.
 
-### Hardware Setup
+## Hardware Setup
 
 The ASUS RT-N66U router has been repurposed for this project due to its Gigabit ports and 5GHz wireless capability. This router serves as the central hub for the rover's and dev network operations.
 
@@ -24,7 +28,7 @@ Terminator is the preferred terminal shell for this project due to its highly us
 
 Visual Studio Code is the chosen integrated development environment (IDE), which is seamlessly synced with GitHub. This IDE serves as the primary code compiler and editor throughout the project.
 
-## ROS2
+# ROS2
 
 To facilitate the project's requirements, ROS2 is the chosen middleware framework. The installation instructions can be found at: [https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html](https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debians.html)
 
