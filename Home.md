@@ -12,3 +12,5 @@ Welcome to the rover_bot wiki! Here information and the build progess of the ent
 * Raspberry Pi Pico: This microcontroller is used since it has a large number of GPIO pins, and allows interrupt pins to be used. Interrupt pins are GPIO pin that allows the signal to be send from the encoder when an event is occurred. These are registered as ticks and used to count the steps taken. 
 * Raspberry Pi 4: The processing power of the Pico is not sufficient for the ROS2, and is hosted on a Raspberry Pi 4
 * FlySky RC controller and receiver:  This is an RC hobby remote that has many input optional, as well as iBus which is the communication protocol used.
+* Pi Camera: Used for object detection and FPV view
+* RPLIDAR: Used for NAV2 and object SLAM detection
